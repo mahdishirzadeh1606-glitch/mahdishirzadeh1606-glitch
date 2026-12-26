@@ -1,16 +1,33 @@
-## Hi there 👋
+👋 Hi, I'm Mahdi Shirzadeh
 
-<!--
-**mahdishirzadeh1606-glitch/mahdishirzadeh1606-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Economics | Research | Data Analysis
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in theoretical economics, econometrics, quantitative research, and programming.
+
+🔬 Research Interests
+
+Theoretical Economics
+
+Econometrics & Statistics
+
+Financial Economics
+
+Data Analysis
+
+💻 Programming & Technology
+
+Python
+
+Data Visualization
+
+🎄 My Creative Project
+
+Christmas Magic – A Christmas Tree Made with Code
+
+🎄 Visit My Christmas Tree
+
+🌱 Always Learning, Always Exploring
+
+Thanks for visiting my profile!
